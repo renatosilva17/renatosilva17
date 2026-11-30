@@ -1,7 +1,7 @@
 <h1 align="center"> Bem-vindo ao meu Perfil! :p </h1>
 
 <p align="center">
-  <img src="sae-itoshi-sae.gif" width="280" alt="Itoshi Sae" width ="280">
+  <img src="nagi.jfif" width="280" alt="Itoshi Sae" width ="280">
 </p>
 
 <p align="center">

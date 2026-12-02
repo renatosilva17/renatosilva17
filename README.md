@@ -56,4 +56,4 @@
  📫 Como Entrar em Contato
 
 - **E-mail:** `renatosilvadeoliveira1917@gmail.com`
-- **GitHub:** [@renatosilva17](https://github.com/renatosilva17)[cite: 4]
+- **GitHub:** [@renatosilva17](https://github.com/renatosilva17)

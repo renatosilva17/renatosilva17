@@ -41,7 +41,7 @@
 ### 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=renatosilva17&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do Renato" />
+  <img src="https://github-readme-stats.vercel.app/api?username=renatosilva17&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="">
 </p>
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=renatosilva17&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens Mais Usadas" />

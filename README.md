@@ -11,13 +11,13 @@
 
 ---
 
-### 👨‍💻 Sobre Mim
+ 👨‍💻 Sobre Mim
 
 - 🚀 Estou cursando **Técnico em Desenvolvimento de Sistemas** no **Senai**.
 - 💻 Apaixonado por tecnologia, programação e criação de sistemas web modernos e interativos.
 - 📍 Localizado na divisa de **São Roque/SP**.
 
-### 🛠️ Tecnologias e Ferramentas
+ 🛠️ Tecnologias e Ferramentas
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
@@ -35,7 +35,7 @@
   <img src="https://raw.githubusercontent.com/renatosilva17/renatosilva17/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
 </p>
 
-### 📊 Estatísticas do GitHub
+ 📊 Estatísticas do GitHub
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=renatosilva17&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
@@ -52,7 +52,8 @@
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=renatosilva17&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
 </p>
-### 📫 Como Entrar em Contato
+
+ 📫 Como Entrar em Contato
 
 - **E-mail:** `renatosilvadeoliveira1917@gmail.com`
 - **GitHub:** [@renatosilva17](https://github.com/renatosilva17)[cite: 4]
